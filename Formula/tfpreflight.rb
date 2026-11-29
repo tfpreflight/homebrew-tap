@@ -5,12 +5,12 @@
 class Tfpreflight < Formula
   desc "Check Terraform plans for predictable AWS apply failures"
   homepage "https://github.com/tfpreflight/tfpreflight"
-  version "0.1.0-beta.9"
+  version "0.1.0-beta.10"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/tfpreflight/tfpreflight/releases/download/v0.1.0-beta.9/tfpreflight_0.1.0-beta.9_darwin_amd64.tar.gz"
-      sha256 "fed3129939af9ddf5a7d8b986721a9571763f3ca7b2b60a80b05060b3ba0f2fe"
+      url "https://github.com/tfpreflight/tfpreflight/releases/download/v0.1.0-beta.10/tfpreflight_0.1.0-beta.10_darwin_amd64.tar.gz"
+      sha256 "b02ce2008e80721495a2303d014d6069981219d35f0a5cd4bc9a38db777901cb"
 
       define_method(:install) do
         bin.install "tfpreflight"
@@ -18,8 +18,8 @@ class Tfpreflight < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/tfpreflight/tfpreflight/releases/download/v0.1.0-beta.9/tfpreflight_0.1.0-beta.9_darwin_arm64.tar.gz"
-      sha256 "abf02f15ea92d30db95fa0265bb156e741e89649883b4e6f9e5e9339b082c7b1"
+      url "https://github.com/tfpreflight/tfpreflight/releases/download/v0.1.0-beta.10/tfpreflight_0.1.0-beta.10_darwin_arm64.tar.gz"
+      sha256 "e194be762b32ea6d0bb666ec44621a7fa359e060cdfe72ffd14d93c68206e577"
 
       define_method(:install) do
         bin.install "tfpreflight"
@@ -30,16 +30,16 @@ class Tfpreflight < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tfpreflight/tfpreflight/releases/download/v0.1.0-beta.9/tfpreflight_0.1.0-beta.9_linux_amd64.tar.gz"
-      sha256 "5a511d117dc5110a75666ff423cf694717368e765b2275b87a2f95b26ad6a036"
+      url "https://github.com/tfpreflight/tfpreflight/releases/download/v0.1.0-beta.10/tfpreflight_0.1.0-beta.10_linux_amd64.tar.gz"
+      sha256 "fbaddc1cf87f5ba9b9e97a01769ab8507d7ec54bf5e0454a0922928a8257f510"
       define_method(:install) do
         bin.install "tfpreflight"
         bin.install_symlink bin/"tfpreflight" => "tfp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tfpreflight/tfpreflight/releases/download/v0.1.0-beta.9/tfpreflight_0.1.0-beta.9_linux_arm64.tar.gz"
-      sha256 "8ec7265c392c8c53e00dbec224734995242a6a24e0548bd13d164afda72854e9"
+      url "https://github.com/tfpreflight/tfpreflight/releases/download/v0.1.0-beta.10/tfpreflight_0.1.0-beta.10_linux_arm64.tar.gz"
+      sha256 "d6a177db50951238ff8d4b16398c4ecbc89447c1e83fa861c71e3de734edd9a4"
       define_method(:install) do
         bin.install "tfpreflight"
         bin.install_symlink bin/"tfpreflight" => "tfp"
